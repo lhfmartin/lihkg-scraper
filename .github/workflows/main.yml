@@ -29,6 +29,12 @@ jobs:
 
     - name: git commit
       run:  git commit -am "Update requirements.txt" || true
+
+    - name: Bump version
+      run: uv version $(date +%Y)
+
+    - name: git commit
+      run:  git commit -am "Bump version" || true
       
     - name: git push
       run: git push
