@@ -23,6 +23,7 @@ class PageDao(Dao):
                 self.thread_pages_raw_jsons_folder_path, f"page_{page_number}.json"
             ),
             "w+",
+            encoding="utf-8",
         ) as f:
             json.dump(page_data, f, ensure_ascii=False)
             f.write("\n")
@@ -33,6 +34,7 @@ class PageDao(Dao):
                 self.thread_pages_raw_jsons_folder_path, f"page_{page_number}.json"
             ),
             "r",
+            encoding="utf-8",
         ) as f:
             page = json.load(f)
         return page

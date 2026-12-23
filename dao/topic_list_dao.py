@@ -13,6 +13,7 @@ class TopicListDao(Dao):
         with open(
             os.path.join(self.artifact_folder_path, "topics.json"),
             "w+",
+            encoding="utf-8",
         ) as f:
             json.dump(topic_list, f, ensure_ascii=False)
             f.write("\n")
@@ -21,6 +22,7 @@ class TopicListDao(Dao):
         with open(
             os.path.join(self.artifact_folder_path, "topics.json"),
             "r",
+            encoding="utf-8",
         ) as f:
             topic_list = json.load(f)
         return topic_list
