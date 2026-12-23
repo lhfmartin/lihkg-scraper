@@ -19,22 +19,19 @@ jobs:
         git config --global user.email "github-actions[bot]@users.noreply.github.com"
       
     - name: Format files
-      run: uv tool run black .
-      
-    - name: git commit
-      run: git commit -am "Format files" || true
+      run: |
+        uv tool run black .
+        git commit -am "Format files" || true
 
     - name: Update requirements.txt
-      run: uv export --no-hashes --no-annotate --no-dev --format requirements.txt --output-file requirements.txt
-
-    - name: git commit
-      run:  git commit -am "Update requirements.txt" || true
+      run: |
+        uv export --no-hashes --no-annotate --no-dev --format requirements.txt --output-file requirements.txt
+        git commit -am "Update requirements.txt" || true
 
     - name: Bump version
-      run: uv version $(date +%Y)
-
-    - name: git commit
-      run:  git commit -am "Bump version" || true
+      run: |
+        uv version $(date +%Y)
+        git commit -am "Bump version" || true
       
     - name: git push
       run: git push
