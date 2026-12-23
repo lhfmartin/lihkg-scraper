@@ -33,5 +33,4 @@ jobs:
         uv version $(date +%Y)
         git commit -am "Bump version" || true
       
-    - name: git push
-      run: git push
+    - run: git push
