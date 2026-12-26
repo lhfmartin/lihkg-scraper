@@ -12,13 +12,13 @@ from postprocessing import consolidate_messages
 IMAGE_DOWNLOAD_STATUS_DOWNLOADED = "downloaded"
 IMAGE_DOWNLOAD_STATUS_FAILED = "failed"
 URLS_TO_SKIP_DL_REGEX_LIST = [
-    "^https://www\.youtube\.com/",
-    "^https://youtu\.be/",
-    "^https://lihkg\.com/thread/",
-    "^https://lih\.kg/",
-    "^https://www\.instagram\.com/",
-    "^https://www\.threads\.com/",
-    "^https://x\.com/",
+    r"^https://www\.youtube\.com/",
+    r"^https://youtu\.be/",
+    r"^https://lihkg\.com/thread/",
+    r"^https://lih\.kg/",
+    r"^https://www\.instagram\.com/",
+    r"^https://www\.threads\.com/",
+    r"^https://x\.com/",
 ]
 REQUEST_HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36",
