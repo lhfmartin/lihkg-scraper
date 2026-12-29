@@ -17,3 +17,14 @@ updates:
       python:
         patterns:
           - '*'
+
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'quarterly'
+    cooldown:
+      default-days: 30
+    groups:
+      github-actions:
+        patterns:
+          - '*'
