@@ -165,7 +165,7 @@ wheels = [
 
 [[package]]
 name = "lihkg-scraper"
-version = "2026"
+version = "2027"
 source = { virtual = "." }
 dependencies = [
     { name = "beautifulsoup4" },
