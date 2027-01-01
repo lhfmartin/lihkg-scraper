@@ -177,7 +177,7 @@ dependencies = [
 [package.metadata]
 requires-dist = [
     { name = "beautifulsoup4", specifier = "==4.15.0" },
-    { name = "posthog", specifier = ">=8.4.0" },
+    { name = "posthog", specifier = ">=8.7.2" },
     { name = "requests", specifier = "==2.34.2" },
     { name = "selenium", specifier = "==4.54.0" },
 ]
@@ -196,16 +196,16 @@ wheels = [
 
 [[package]]
 name = "posthog"
-version = "8.4.0"
+version = "8.7.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "distro" },
     { name = "requests" },
     { name = "typing-extensions" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/96/db/fead2ee6a3b6038a81bce4d1390ce0e06705ce56859ddab272969eea5cf0/posthog-8.4.0.tar.gz", hash = "sha256:9e92f721796e28aa0f5048e35acb4934b3f27ae1f343960675668fcd84992938", size = 1060156, upload-time = "2026-11-27T07:35:30.393Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/64/7c/839123dd3f222b9e45bc1cd5224280cacfee69d34bd32e82d661b5097452/posthog-8.7.2.tar.gz", hash = "sha256:363841b60f3c841388846481a1b3a19e61d3bd3f3c57d51391857f3124d27c1c", size = 558901, upload-time = "2026-12-01T19:36:03.449Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/6b/6c/21d9039c273e962996d7a29abc9cb29006bcd19047165ef60628f1265fad/posthog-8.4.0-py3-none-any.whl", hash = "sha256:49ef27ecdb05fead3a5ab99ee05a3d69954704574c59df10417db19d5a51d904", size = 1213945, upload-time = "2026-11-27T07:35:28.479Z" },
+    { url = "https://files.pythonhosted.org/packages/19/4e/47cd07793c7ce29f7819abba52d309481f13981d6c573cb243b64543d77e/posthog-8.7.2-py3-none-any.whl", hash = "sha256:c42613f7d67c5b06a4bd9eafa179c7152975fe87c06a645df1654a86f27f03eb", size = 639656, upload-time = "2026-12-01T19:36:01.851Z" },
 ]
 
 [[package]]
